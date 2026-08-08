@@ -1,0 +1,55 @@
+﻿PVObject_=pvProject
+  Comment=Project_10MW_Tehran_810101410
+  Version=8.1.2
+  Flags=$00080010
+PrintSettings=TPrintSettings
+  PrintCoverPage=True
+  CoverPagePJNameText=Project:  Project_10MW_Tehran_810101410
+  ClientDesignation=Client
+  UserDesignation=Yegane Heidari 810101410
+  PrintedSections=proCoverPage,proVCSummary,proVCParams,proVCShadings,proVCMainRes,proVCCircuitDiagram,proVCLossDiagram,proVCPredefPlots,
+EndTags
+MeteoFileName=Tehran_MN90_SYN.MET
+MeteoFileDate=26/05/26 13:07
+PVObject_SitePrj=pvSite
+  Comment=Tehran;Iran;Asia;
+  Flags=$0006283F
+  NomF=Tehran
+  Site=Tehran
+  Country=Iran
+  Region=Asia
+  Source=Tehran_MN90.SIT -- Meteonorm 9.0 dll, Sat=100%
+  SourceType=Meteonorm90DLL
+  Latitude=35.4161
+  Longitude=51.1522
+  Altitude=995
+  TimeZone=3.5
+  HLeg=True
+  UnitsDisp=kWh_m2_m
+  Albedo=0.20
+  DateBeg=01/01/80 00:00
+  DateEnd=31/12/80 23:00
+  GlobalH=91.9,111.0,154.9,178.9,215.7,230.5,233.4,220.5,180.7,136.2,86.4,76.8,1916.9,
+  DiffuseH=29.4,33.3,48.3,65.6,74.0,74.0,71.5,60.4,45.8,41.6,34.2,29.8,607.9,
+  TAmb=4.81,6.71,12.11,17.31,23.91,29.41,31.71,29.91,25.81,18.72,10.22,5.61,18.09,
+  WindVel=1.88,2.44,2.82,2.71,3.04,2.51,2.51,2.29,1.98,1.88,1.72,1.59,2.28,
+  Linke=3.311,3.740,4.151,5.467,5.308,6.044,5.926,4.737,4.462,3.766,3.484,3.934,4.530,
+  RelHum=0.534,0.495,0.402,0.373,0.276,0.195,0.200,0.207,0.225,0.323,0.510,0.563,0.358,
+  Extraterr=154.6,180.9,253.9,297.6,342.1,344.8,349.3,321.5,266.2,219.7,162.5,142.5,3035.6,
+  YrToYrVar=1.131
+End of PVObject pvSite
+Albedo=0.400,0.400,0.400,0.400,0.400,0.400,0.400,0.400,0.400,0.400,0.400,0.400,
+DesignTempMin=-10
+TempOper=50
+TempOperMin=20
+TempOperMax=60
+LimOverloadLoss=4.00
+DiscrOrientDiff=6.00
+SpreadMaxDiff=3.00
+MaxSystem_ShdRatio=1.50
+RegionMeteo=1
+CorrAlttemp=-0.0055
+SiteMeteoMaxDistForList=10
+TranspositionAlgorithm=CircSolSeparate
+ACLossesRef=STC
+End of PVObject pvProject
